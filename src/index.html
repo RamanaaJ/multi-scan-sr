@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Scan Super-Resolution Scanner</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; text-align: center; }
+    #preview { max-width: 100%; margin: 20px 0; }
+    button { padding: 10px 20px; margin: 5px; font-size: 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Multi-Scan Document Scanner</h1>
+  <p>Capture 3–5 photos and merge them into a crisp document.</p>
+  <button id="captureBtn">Take Photo 1</button>
+  <button id="processBtn" disabled>Process & Export PDF</button>
+  <br>
+  <img id="preview" alt="Preview will appear here">
+  <script type="module" src="../src/index.js"></script>
+</body>
+</html>
